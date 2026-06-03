@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetPass Japan — Hero Section</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV
+       ============================================================ -->
+  <header class="nav" role="banner">
+    <a href="#" class="nav-logo" aria-label="PetPass Japan ホームへ">
+      <div class="nav-logo-icon" aria-hidden="true">🐾</div>
+      <span class="nav-logo-text">PetPass Japan</span>
+    </a>
+
+    <nav aria-label="メインナビゲーション">
+      <ul class="nav-links">
+        <li><a href="#about">会社概要</a></li>
+        <li><a href="#export">輸出サポート</a></li>
+        <li><a href="#import">輸入サポート</a></li>
+        <li><a href="#pricing">料金</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-hamburger" aria-label="メニューを開く" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <a href="#contact" class="nav-cta">無料相談 →</a>
+
+    <!-- Language switch -->
+    <div class="lang-switch" aria-label="言語切替">
+      <button class="lang-btn lang-btn--active" data-lang="jp" aria-pressed="true">JP</button>
+      <span class="lang-switch-divider" aria-hidden="true"></span>
+      <button class="lang-btn" data-lang="en" aria-pressed="false" onclick="location.href='en.html'">EN</button>
+    </div>
+
+  </header>
+
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" aria-label="ヒーローセクション">
+
+    <!-- ── LEFT: COPY ─────────────────────────────────────────── -->
+    <div class="hero-copy">
+
+      <!-- Eyebrow badge -->
+      <div class="hero-badge" role="note">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        <span>ペット国際輸出入の専門家</span>
+      </div>
+
+      <!-- Headline -->
+      <h1 class="hero-headline">
+        ペットの国際移動を<br>
+        <em>確かな経験で</em><br>
+        安心サポート
+      </h1>
+
+      <!-- Sub headline -->
+      <p class="hero-sub">
+        書類作成から検疫・フライト手配まで、<br>
+        すべてワンストップでお任せください。<br>
+        大切な家族（ペット）の旅を、<br>
+        安心して任せられる専門家がいます。
+      </p>
+
+      <!-- CTAs -->
+      <div class="hero-cta-group">
+        <a href="#contact" class="btn-primary">
+          まずは無料でご相談ください
+          <span class="btn-primary-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#pricing" class="btn-secondary">
+          料金を見る
+        </a>
+      </div>
+
+      <!-- Response note -->
+      <p class="hero-response-note">
+        返信は通常24時間以内 &nbsp;·&nbsp; LINE / WhatsApp / WeChat 対応
+      </p>
+
+      <!-- Stats -->
+      <div class="hero-stats" role="list" aria-label="実績">
+        <div class="stat-item" role="listitem">
+          <div class="stat-number">800<sup>+</sup></div>
+          <div class="stat-label">総サポート件数</div>
+        </div>
+        <div class="stat-item" role="listitem">
+          <div class="stat-number">100<sup>+</sup></div>
+          <div class="stat-label">年間対応件数</div>
+        </div>
+        <div class="stat-item" role="listitem">
+          <div class="stat-number">提携</div>
+          <div class="stat-label">動物病院<br>サポート体制</div>
+        </div>
+      </div>
+
+    </div><!-- /hero-copy -->
+
+
+    <!-- ── RIGHT: VISUAL ──────────────────────────────────────── -->
+    <div class="hero-visual" aria-hidden="true">
+
+      <!-- Image wrap -->
+      <!-- PRODUCTION: Replace the placeholder div below with:
+           <img
+             src="path/to/pet-hero-photo.jpg"
+             alt="飼い主に寄り添う愛犬、旅の準備が整っています"
+             width="900" height="1000"
+             loading="eager"
+           >
+
+           Recommended photo:
+           - Warm-toned lifestyle shot of a dog/cat looking calm
+           - Owner's hands gently present but pet is the focal point
+           - Soft, shallow depth-of-field
+           - Natural light, cream/sage tones to match palette
+      -->
+      <div class="hero-image-wrap">
+      <img
+        src="./images/hero-pet.jpg"
+        alt="ペットと飼い主の海外渡航サポート"
+        class="hero-image"
+      >
+    </div>
+
+      <!-- Soft blend into left background -->
+      <div class="hero-image-overlay" aria-hidden="true"></div>
+
+      <!-- Floating: social proof card -->
+      <div class="trust-card" role="complementary" aria-label="お客様の声">
+        <div class="trust-card-label">今月のサポート実績</div>
+        <div class="trust-card-avatars" aria-hidden="true">
+          <div class="trust-avatar">🐕</div>
+          <div class="trust-avatar">🐈</div>
+          <div class="trust-avatar">🐩</div>
+          <div class="trust-avatar">+12</div>
+        </div>
+        <div class="trust-card-text">15組のご家族をサポート</div>
+        <div class="trust-card-sub">東京 → ロンドン・NY・シンガポール 他</div>
+      </div>
+
+      <!-- Floating: certification badge -->
+      <div class="cert-badge" role="complementary" aria-label="提携情報">
+        <div class="cert-icon" aria-hidden="true">🩺</div>
+        <div class="cert-text">
+          <div class="cert-title">提携動物病院あり</div>
+          <div class="cert-sub">渡航前の健康診断・書類対応</div>
+        </div>
+      </div>
+
+    </div><!-- /hero-visual -->
+    
+  </section>
+
+    <!-- ABOUT START -->
+    <section class="about" id="about" aria-label="私たちについて">
+      <div class="about-inner">
+
+        <!-- Eyebrow -->
+        <div class="about-eyebrow about-reveal">
+          <span class="about-eyebrow-dot" aria-hidden="true"></span>
+          <span>私たちについて &nbsp;/&nbsp; About Us</span>
+        </div>
+
+        <!-- Headline -->
+        <h2 class="about-headline about-reveal about-reveal-d1">
+          ペットの国際移動は、<br>
+          <em>準備さえ整えば、怖くない。</em>
+        </h2>
+
+        <!-- Lead -->
+        <p class="about-lead about-reveal about-reveal-d2">
+          日本から海外へのペットの渡航は、事前の準備が整っていれば決して難しいことではありません。<br>
+          同様に、日本への入国も同じです。
+        </p>
+
+        <!-- Stats -->
+        <div class="about-stats about-reveal about-reveal-d2" role="list" aria-label="実績">
+
+          <div class="about-stat-card" role="listitem">
+            <div class="about-stat-number">800<sup>+</sup></div>
+            <div class="about-stat-label">累計サポート件数</div>
+          </div>
+
+          <div class="about-stat-divider" aria-hidden="true"></div>
+
+          <div class="about-stat-card" role="listitem">
+            <div class="about-stat-number">100<sup>+</sup></div>
+            <div class="about-stat-label">年間対応件数</div>
+          </div>
+
+          <div class="about-stat-divider" aria-hidden="true"></div>
+
+          <div class="about-stat-card" role="listitem">
+            <div class="about-stat-number">コロナ前</div>
+            <div class="about-stat-label">から運営</div>
+          </div>
+
+          <div class="about-stat-divider" aria-hidden="true"></div>
+
+          <div class="about-stat-card" role="listitem">
+            <div class="about-stat-number">提携</div>
+            <div class="about-stat-label">動物病院あり</div>
+          </div>
+
+        </div>
+
+        <!-- Story cards -->
+        <div class="about-cards">
+
+          <div class="about-card about-reveal about-reveal-d2">
+            <div class="about-card-icon" aria-hidden="true">🐾</div>
+            <h3 class="about-card-title">コロナ以前からの実績</h3>
+            <p class="about-card-body">
+              私たちはコロナ以前よりペットの海外輸出サポートをおこなってきました。
+              今までにサポートしたお客様は<strong>800件以上</strong>にのぼります。
+            </p>
+          </div>
+
+          <div class="about-card about-reveal about-reveal-d3">
+            <div class="about-card-icon" aria-hidden="true">✈️</div>
+            <h3 class="about-card-title">増え続ける輸出入ニーズ</h3>
+            <p class="about-card-body">
+              コロナ禍以降はインバウンド来日客の増加により、
+              ペットを連れて帰国したいお客様のサポートを含め、
+              <strong>年間100件以上</strong>の輸出入対応の実績があります。
+            </p>
+          </div>
+
+          <div class="about-card about-reveal about-reveal-d4">
+            <div class="about-card-icon" aria-hidden="true">🤝</div>
+            <h3 class="about-card-title">万全のサポートをお約束</h3>
+            <p class="about-card-body">
+              あなたのご家族（ペット）の旅がスムーズかつ安心なものとなるよう、
+              渡航当日まで伴走いたします。
+            </p>
+          </div>
+        </div>
+
+          <!-- Divider -->
+          <div class="about-rule about-reveal about-reveal-d3" aria-hidden="true">
+            <span class="about-rule-dot"></span>
+          </div>
+
+          <!-- Pillars label -->
+          <p class="about-pillars-label about-reveal about-reveal-d3">
+            当社の安心サポート体制
+          </p>
+
+          <!-- Pillar cards -->
+          <div class="about-pillars about-reveal about-reveal-d4" role="list" aria-label="サポート体制">
+
+            <div class="pillar-card" role="listitem">
+              <div class="pillar-icon" aria-hidden="true">🌏</div>
+              <div class="pillar-title">各国規制に精通</div>
+              <p class="pillar-body">仕向先各国への輸入規制を常に把握。最新情報でサポートします。</p>
+            </div>
+
+            <div class="pillar-card" role="listitem">
+              <div class="pillar-icon" aria-hidden="true">📋</div>
+              <div class="pillar-title">年間100件以上の実績</div>
+              <p class="pillar-body">豊富な経験と実績で、はじめての方も安心してお任せいただけます。</p>
+            </div>
+
+            <div class="pillar-card" role="listitem">
+              <div class="pillar-icon" aria-hidden="true">🏥</div>
+              <div class="pillar-title">提携動物病院</div>
+              <p class="pillar-body">提携の動物病院と連携し、健康診断・証明書取得をスムーズに。</p>
+            </div>
+
+            <div class="pillar-card" role="listitem">
+              <div class="pillar-icon" aria-hidden="true">🔄</div>
+              <div class="pillar-title">ワンストップ対応</div>
+              <p class="pillar-body">書類作成から検疫・フライト手配・通関まで、すべて一社で完結。</p>
+            </div>
+
+            <div class="pillar-card" role="listitem">
+              <div class="pillar-icon" aria-hidden="true">📅</div>
+              <div class="pillar-title">渡航当日まで安心</div>
+              <p class="pillar-body">スケジュール作成から当日の手続きまで、最後まで伴走します。</p>
+            </div>
+
+            <div class="pillar-card" role="listitem">
+              <div class="pillar-icon" aria-hidden="true">💴</div>
+              <div class="pillar-title">明確な料金体系</div>
+              <p class="pillar-body">すべての費用を事前に明示。隠れた追加費用はありません。</p>
+            </div>
+
+          </div>
+
+          <!-- Trust badges -->
+          <div class="about-badges about-reveal about-reveal-d5" aria-label="対応手段">
+            <div class="about-badge"><span class="about-badge-icon" aria-hidden="true">💬</span><span class="about-badge-text">LINE</span></div>
+            <div class="about-badge"><span class="about-badge-icon" aria-hidden="true">📱</span><span class="about-badge-text">WhatsApp</span></div>
+            <div class="about-badge"><span class="about-badge-icon" aria-hidden="true">💚</span><span class="about-badge-text">WeChat</span></div>
+            <div class="about-badge"><span class="about-badge-icon" aria-hidden="true">✉️</span><span class="about-badge-text">メール</span></div>
+            <div class="about-badge"><span class="about-badge-icon" aria-hidden="true">🩺</span><span class="about-badge-text">提携動物病院</span></div>
+            <div class="about-badge"><span class="about-badge-icon" aria-hidden="true">🔒</span><span class="about-badge-text">明確な料金</span></div>
+            <div class="about-badge"><span class="about-badge-icon" aria-hidden="true">📅</span><span class="about-badge-text">24時間以内返信</span></div>
+          </div>
+    </section>
+
+    <!-- SERVICES START -->
+    <section class="services" id="services" aria-label="サービス">
+      <div class="services-inner">
+
+        <!-- Eyebrow -->
+        <div class="services-eyebrow">
+          <span class="services-eyebrow-dot" aria-hidden="true"></span>
+          <span>サービス &nbsp;/&nbsp; Our Services</span>
+        </div>
+
+        <!-- Headline -->
+        <h2 class="services-headline">
+          あなたのペットの旅を、<br>
+          <em>どこへでも。</em>
+        </h2>
+
+        <!-- Lead -->
+        <p class="services-lead">
+          輸出・輸入どちらも対応しています。まずはご希望の方向をお選びください。
+        </p>
+
+        <!-- Two cards -->
+        <div class="services-cards">
+
+          <!-- Export card -->
+          <a class="services-card services-card--export" href="#export" aria-label="輸出サポートの詳細へ">
+            <div class="services-card-inner">
+              <div class="services-card-icon" aria-hidden="true">✈️</div>
+              <div class="services-card-tag">Export</div>
+              <h3 class="services-card-title">日本から海外への<br>輸出サポート</h3>
+              <p class="services-card-body">
+                仕向先の輸入条件確認から書類作成・検疫申請・フライト手配・通関まで、すべてお任せください。
+              </p>
+              <ul class="services-card-list">
+                <li>仕向先の輸入条件の確認とサポート</li>
+                <li>必要書類の作成代行</li>
+                <li>動物検疫所への申請・輸出検査代行</li>
+                <li>ペットのフライト手配</li>
+                <li>通関手続き代行</li>
+                <li>現地通関代理店の手配</li>
+              </ul>
+              <div class="services-card-cta">
+                詳しく見る
+                <span class="services-card-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Import card -->
+          <a class="services-card services-card--import" href="#import" aria-label="輸入サポートの詳細へ">
+            <div class="services-card-inner">
+              <div class="services-card-icon" aria-hidden="true">🏡</div>
+              <div class="services-card-tag">Import</div>
+              <h3 class="services-card-title">海外から日本への<br>輸入サポート</h3>
+              <p class="services-card-body">
+                日本の入国条件確認から書類作成・輸入検査申請・通関手配まで、安心してご依頼いただけます。
+              </p>
+              <ul class="services-card-list">
+                <li>日本入国条件の確認とサポート</li>
+                <li>必要書類の作成代行</li>
+                <li>輸入検査申請手続きの代行</li>
+                <li>通関手配（貨物の場合）</li>
+              </ul>
+              <div class="services-card-cta">
+                詳しく見る
+                <span class="services-card-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+        </div><!-- /services-cards -->
+
+        <!-- Bottom note -->
+        <p class="services-note">
+          どちらのサービスもまずは
+          <a href="#contact" class="services-note-link">無料相談</a>
+          からお気軽にどうぞ。返信は通常24時間以内です。
+        </p>
+
+      </div>
+    </section>
+    <!-- SERVICES END -->
+
+    <!-- GLOBAL NETWORK START -->
+    <section class="global-network" id="global-network" aria-label="グローバルネットワーク">
+      <div class="global-network-inner">
+
+        <!-- Eyebrow -->
+        <div class="global-network-eyebrow">
+          <span class="global-network-eyebrow-dot" aria-hidden="true"></span>
+          <span>グローバルネットワーク &nbsp;/&nbsp; Global Network</span>
+        </div>
+
+        <!-- Headline -->
+        <h2 class="global-network-headline">
+          日本から世界中へ。<br>
+          <em>世界中から、日本へ。</em>
+        </h2>
+
+        <!-- Lead -->
+        <p class="global-network-lead">
+          EU・北米・アジアをはじめ、主要仕向先の輸入規制を常に把握しています。<br>
+          どの国へのご渡航でも、安心してお任せください。
+        </p>
+
+        <!-- Image -->
+        <div class="global-network-image-wrap">
+          <img
+            src="./images/global-network.png"
+            alt="日本から世界中へのペット輸出入ネットワーク地図"
+            class="global-network-image"
+            loading="lazy"
+            width="1200"
+            height="600"
+          >
+        </div>
+
+        <!-- Region badges -->
+        <div class="global-network-regions" aria-label="対応地域">
+          <div class="global-network-region">
+            <span class="global-network-region-icon" aria-hidden="true">🇪🇺</span>
+            <span class="global-network-region-text">EU・UK</span>
+          </div>
+          <div class="global-network-region">
+            <span class="global-network-region-icon" aria-hidden="true">🇺🇸</span>
+            <span class="global-network-region-text">北米</span>
+          </div>
+          <div class="global-network-region">
+            <span class="global-network-region-icon" aria-hidden="true">🇸🇬</span>
+            <span class="global-network-region-text">シンガポール</span>
+          </div>
+          <div class="global-network-region">
+            <span class="global-network-region-icon" aria-hidden="true">🇭🇰</span>
+            <span class="global-network-region-text">香港</span>
+          </div>
+          <div class="global-network-region">
+            <span class="global-network-region-icon" aria-hidden="true">🌏</span>
+            <span class="global-network-region-text">その他地域</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- GLOBAL NETWORK END -->
+
+    <!-- EXPORT START -->
+    <section class="export" id="export" aria-label="輸出サポート">
+      <div class="export-inner">
+
+        <!-- Eyebrow -->
+        <div class="export-eyebrow">
+          <span class="export-eyebrow-dot" aria-hidden="true"></span>
+          <span>輸出サポート &nbsp;/&nbsp; Export Support</span>
+        </div>
+
+        <!-- Headline -->
+        <h2 class="export-headline">
+          日本から海外への<br>
+          <em>輸出サポート</em>
+        </h2>
+
+        <!-- Image area -->
+        <div class="export-image-wrap">
+          <img
+            src="./images/export.jpg"
+            alt="ペットの海外輸出サポートイメージ"
+            class="export-image"
+            loading="lazy"
+            width="1200"
+            height="560"
+          >
+          <!-- Floating badge -->
+          <div class="export-image-badge">
+            <span class="export-image-badge-icon" aria-hidden="true">✈️</span>
+            <div>
+              <div class="export-image-badge-title">Japan → World</div>
+              <div class="export-image-badge-sub">全手続きワンストップ対応</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Intro text -->
+        <div class="export-intro">
+          <p class="export-intro-text">
+            仕向先の輸入条件の確認から、必要書類の作成・動物検疫所への申請・フライト手配・通関まで、
+            すべての手続きを代行いたします。はじめての方でも安心してお任せください。
+          </p>
+        </div>
+
+        <!-- Support details -->
+        <div class="export-details">
+
+          <div class="export-detail-card">
+            <div class="export-detail-number" aria-hidden="true">01</div>
+            <div class="export-detail-content">
+              <div class="export-detail-icon" aria-hidden="true">📋</div>
+              <h3 class="export-detail-title">必要書類の作成代行</h3>
+              <p class="export-detail-body">
+                仕向先ごとに異なる必要書類を正確に作成・整備します。
+                記入ミスや漏れによる渡航トラブルを防ぎます。
+              </p>
+            </div>
+          </div>
+
+          <div class="export-detail-card">
+            <div class="export-detail-number" aria-hidden="true">02</div>
+            <div class="export-detail-content">
+              <div class="export-detail-icon" aria-hidden="true">🏥</div>
+              <h3 class="export-detail-title">動物検疫所への申請と輸出検査の代行</h3>
+              <p class="export-detail-body">
+                動物検疫所への事前申請から輸出検査当日の対応まで、
+                すべて代行いたします。お客様の負担を最小限に抑えます。
+              </p>
+            </div>
+          </div>
+
+          <div class="export-detail-card">
+            <div class="export-detail-number" aria-hidden="true">03</div>
+            <div class="export-detail-content">
+              <div class="export-detail-icon" aria-hidden="true">✈️</div>
+              <h3 class="export-detail-title">ペットのフライト手配</h3>
+              <p class="export-detail-body">
+                ペットに適した航空会社・便・輸送方法を選定し、
+                予約・手配を代行します。機内持ち込み・貨物どちらにも対応しています。
+              </p>
+            </div>
+          </div>
+
+          <div class="export-detail-card">
+            <div class="export-detail-number" aria-hidden="true">04</div>
+            <div class="export-detail-content">
+              <div class="export-detail-icon" aria-hidden="true">🛃</div>
+              <h3 class="export-detail-title">通関手続き代行</h3>
+              <p class="export-detail-body">
+                日本側の輸出通関手続きを代行いたします。
+                書類の不備や手続きの遅延が起きないよう、丁寧に対応します。
+              </p>
+            </div>
+          </div>
+
+          <div class="export-detail-card">
+            <div class="export-detail-number" aria-hidden="true">05</div>
+            <div class="export-detail-content">
+              <div class="export-detail-icon" aria-hidden="true">🌏</div>
+              <h3 class="export-detail-title">現地通関代理店の手配</h3>
+              <p class="export-detail-body">
+                仕向先での通関手続きを担う現地代理店を手配します。
+                到着後もスムーズに受け取りができるようサポートします。
+              </p>
+            </div>
+          </div>
+
+        </div><!-- /export-details -->
+
+        <!-- CTA -->
+        <div class="export-cta-wrap">
+          <a href="#contact" class="export-cta-primary">
+            輸出サポートを相談する
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#pricing" class="export-cta-secondary">
+            料金を見る
+          </a>
+        </div>
+
+      </div>
+    </section>
+    <!-- EXPORT END -->
+
+    <!-- IMPORT START -->
+    <section class="import" id="import" aria-label="輸入サポート">
+      <div class="import-inner">
+
+        <!-- Eyebrow -->
+        <div class="import-eyebrow">
+          <span class="import-eyebrow-dot" aria-hidden="true"></span>
+          <span>輸入サポート &nbsp;/&nbsp; Import Support</span>
+        </div>
+
+        <!-- Headline -->
+        <h2 class="import-headline">
+          海外から日本への<br>
+          <em>輸入サポート</em>
+        </h2>
+
+        <!-- Image area -->
+        <div class="import-image-wrap">
+          <img
+            src="./images/import.jpg"
+            alt="ペットと飼い主の日本での再会イメージ"
+            class="import-image"
+            loading="lazy"
+            width="1200"
+            height="560"
+          >
+          <!-- Floating badge -->
+          <div class="import-image-badge">
+            <span class="import-image-badge-icon" aria-hidden="true">🏡</span>
+            <div>
+              <div class="import-image-badge-title">海外 → 日本</div>
+              <div class="import-image-badge-sub">日本到着サポート</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Intro text -->
+        <div class="import-intro">
+          <p class="import-intro-text">
+            海外から日本へペットを連れて帰国・入国する際の、
+            入国条件の確認から書類作成・検疫申請・通関手配まで、
+            すべての手続きを代行いたします。
+            インバウンドのお客様にも丁寧に対応しています。
+          </p>
+        </div>
+
+        <!-- Detail cards -->
+        <div class="import-details">
+
+          <div class="import-detail-card">
+            <div class="import-detail-number" aria-hidden="true">01</div>
+            <div class="import-detail-content">
+              <div class="import-detail-icon" aria-hidden="true">🌏</div>
+              <div>
+                <h3 class="import-detail-title">日本の入国条件の確認とそのサポート</h3>
+                <p class="import-detail-body">
+                  日本への動物輸入には厳格な入国条件があります。
+                  出発国・ワクチン接種歴・マイクロチップ等の要件を事前に確認し、
+                  スムーズな入国のための準備をサポートします。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="import-detail-card">
+            <div class="import-detail-number" aria-hidden="true">02</div>
+            <div class="import-detail-content">
+              <div class="import-detail-icon" aria-hidden="true">📋</div>
+              <div>
+                <h3 class="import-detail-title">必要書類の作成代行</h3>
+                <p class="import-detail-body">
+                  日本の動物検疫所が要求する書類を正確に作成・整備します。
+                  書類の不備による隔離・遅延のリスクを最小限に抑えます。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="import-detail-card">
+            <div class="import-detail-number" aria-hidden="true">03</div>
+            <div class="import-detail-content">
+              <div class="import-detail-icon" aria-hidden="true">🏥</div>
+              <div>
+                <h3 class="import-detail-title">動物検疫所への申請と輸入検査の代行</h3>
+                <p class="import-detail-body">
+                  日本の動物検疫所への事前申請から、
+                  到着時の輸入検査対応まで代行いたします。
+                  検疫期間の短縮・スムーズな通過をサポートします。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="import-detail-card">
+            <div class="import-detail-number" aria-hidden="true">04</div>
+            <div class="import-detail-content">
+              <div class="import-detail-icon" aria-hidden="true">🛃</div>
+              <div>
+                <h3 class="import-detail-title">通関手続き代行</h3>
+                <p class="import-detail-body">
+                  日本側の輸入通関手続きを代行いたします。
+                  必要書類の準備から申告まで、
+                  お客様の負担なくスムーズに進めます。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="import-detail-card">
+            <div class="import-detail-number" aria-hidden="true">05</div>
+            <div class="import-detail-content">
+              <div class="import-detail-icon" aria-hidden="true">📦</div>
+              <div>
+                <h3 class="import-detail-title">輸送手配（貨物の場合）</h3>
+                <p class="import-detail-body">
+                  貨物として輸送する場合の航空会社・便の手配を代行します。
+                  ペットが安全かつ快適に日本へ到着できるよう、
+                  最適な輸送方法を選定します。
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /import-details -->
+
+        <!-- CTA -->
+        <div class="import-cta-wrap">
+          <a href="#contact" class="import-cta-primary">
+            輸入サポートを相談する
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#pricing" class="import-cta-secondary">
+            料金を見る
+          </a>
+        </div>
+
+      </div>
+    </section>
+    <!-- IMPORT END -->
+
+    <!-- TRUST START -->
+    <section class="trust" id="trust" aria-label="安心サポート体制">
+      <div class="trust-section-inner">
+
+        <!-- Eyebrow -->
+        <div class="trust-eyebrow">
+          <span class="trust-eyebrow-dot" aria-hidden="true"></span>
+          <span>安心サポート体制 &nbsp;/&nbsp; Why Choose Us</span>
+        </div>
+
+        <!-- Headline -->
+        <h2 class="trust-headline">
+          選ばれる理由は、<br>
+          <em>確かな実績と体制。</em>
+        </h2>
+
+        <!-- Lead -->
+        <p class="trust-lead">
+          はじめてのペット渡航でも、安心してお任せいただける理由があります。
+        </p>
+
+        <!-- Feature cards grid -->
+        <div class="trust-grid">
+
+          <!-- Card 1 — large, spans 2 cols -->
+          <div class="trust-feat-card trust-feat-card--large">
+            <div class="trust-feat-card-icon" aria-hidden="true">📊</div>
+            <div class="trust-feat-card-number">100<span class="trust-feat-card-unit">件以上</span></div>
+            <h3 class="trust-feat-card-title">年間サポート実績</h3>
+            <p class="trust-feat-card-body">
+              コロナ以前より運営を続け、累計800件以上・年間100件以上の輸出入サポートを対応しています。
+              豊富な経験と実績で、はじめての方でも安心してご依頼いただけます。
+            </p>
+            <div class="trust-feat-card-badge">
+              <span>累計 800件以上</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="trust-feat-card">
+            <div class="trust-feat-card-icon" aria-hidden="true">🏥</div>
+            <h3 class="trust-feat-card-title">提携動物病院による<br>サポート体制</h3>
+            <p class="trust-feat-card-body">
+              提携の動物病院と連携し、渡航前の健康診断・証明書取得をスムーズにサポートします。
+              医療面でも安心の体制が整っています。
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="trust-feat-card">
+            <div class="trust-feat-card-icon" aria-hidden="true">🔄</div>
+            <h3 class="trust-feat-card-title">全手続き<br>ワンストップ対応</h3>
+            <p class="trust-feat-card-body">
+              書類作成・検疫申請・フライト手配・通関まで、すべてを一社で完結。
+              複数の業者に連絡する手間は一切不要です。
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="trust-feat-card">
+            <div class="trust-feat-card-icon" aria-hidden="true">📅</div>
+            <h3 class="trust-feat-card-title">渡航当日まで<br>安心サポート</h3>
+            <p class="trust-feat-card-body">
+              スケジュール作成から渡航当日の空港手続きまで、最後まで伴走いたします。
+              当日も安心してお任せください。
+            </p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="trust-feat-card">
+            <div class="trust-feat-card-icon" aria-hidden="true">💴</div>
+            <div class="trust-feat-card-content-row">
+              <div>
+                <h3 class="trust-feat-card-title">明確な料金体制</h3>
+                <p class="trust-feat-card-body">
+                  すべての費用を事前にご提示します。隠れた追加費用は一切ありません。
+                  お見積もりは無料ですので、まずはお気軽にご相談ください。
+                </p>
+              </div>
+              <a href="#pricing" class="trust-feat-card-link">
+                料金を見る <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+        </div><!-- /trust-grid -->
+
+        <!-- Bottom CTA -->
+        <div class="trust-cta-wrap">
+          <a href="#contact" class="trust-cta-primary">
+            無料相談をはじめる
+            <span aria-hidden="true">→</span>
+          </a>
+          <p class="trust-cta-note">返信は通常24時間以内 &nbsp;·&nbsp; LINE / WhatsApp / WeChat 対応</p>
+        </div>
+
+      </div>
+    </section>
+    <!-- TRUST END -->
+
+    <!-- PROCESS START -->
+    <section class="process" id="process" aria-label="ご依頼までの流れ">
+      <div class="process-inner">
+
+        <!-- Eyebrow -->
+        <div class="process-eyebrow">
+          <span class="process-eyebrow-dot" aria-hidden="true"></span>
+          <span>ご依頼までの流れ &nbsp;/&nbsp; How It Works</span>
+        </div>
+
+        <!-- Headline -->
+        <h2 class="process-headline">
+          ご依頼から渡航まで、<br>
+          <em>すべてお任せください。</em>
+        </h2>
+
+        <!-- Lead -->
+        <p class="process-lead">
+          はじめての方でも安心。担当スタッフが渡航当日まで丁寧にサポートします。
+        </p>
+
+        <!-- Timeline -->
+        <div class="process-timeline">
+
+          <!-- Step 1 — highlighted entry point -->
+          <div class="process-step process-step--featured">
+            <div class="process-step-left">
+              <div class="process-step-number">01</div>
+              <div class="process-step-line" aria-hidden="true"></div>
+            </div>
+            <div class="process-step-content">
+              <div class="process-step-tag">まずはここから</div>
+              <h3 class="process-step-title">無料相談</h3>
+              <p class="process-step-body">
+                お気軽にご連絡ください。ご不明な点は何でもお聞きします。
+              </p>
+              <div class="process-step-channels">
+                <span class="process-channel">💬 LINE</span>
+                <span class="process-channel">📱 WhatsApp</span>
+                <span class="process-channel">💚 WeChat</span>
+                <span class="process-channel">✉️ メール</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-step">
+            <div class="process-step-left">
+              <div class="process-step-number">02</div>
+              <div class="process-step-line" aria-hidden="true"></div>
+            </div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">条件確認</h3>
+              <p class="process-step-body">
+                仕向先の輸入条件・必要書類・スケジュールを確認します。
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-step">
+            <div class="process-step-left">
+              <div class="process-step-number">03</div>
+              <div class="process-step-line" aria-hidden="true"></div>
+            </div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">見積もり</h3>
+              <p class="process-step-body">
+                サービス内容・費用を明確にご提示します。隠れた費用は一切ありません。
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-step">
+            <div class="process-step-left">
+              <div class="process-step-number">04</div>
+              <div class="process-step-line" aria-hidden="true"></div>
+            </div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">契約</h3>
+              <p class="process-step-body">
+                内容にご納得いただけましたら、正式にご契約となります。
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="process-step">
+            <div class="process-step-left">
+              <div class="process-step-number">05</div>
+              <div class="process-step-line" aria-hidden="true"></div>
+            </div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">スケジュール作成</h3>
+              <p class="process-step-body">
+                渡航日から逆算して、検疫・書類・フライトのスケジュールを作成します。
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 6 -->
+          <div class="process-step">
+            <div class="process-step-left">
+              <div class="process-step-number">06</div>
+              <div class="process-step-line" aria-hidden="true"></div>
+            </div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">書類確認</h3>
+              <p class="process-step-body">
+                必要書類の作成・確認を行います。不備がないよう丁寧にチェックします。
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 7 -->
+          <div class="process-step">
+            <div class="process-step-left">
+              <div class="process-step-number">07</div>
+              <div class="process-step-line" aria-hidden="true"></div>
+            </div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">輸出入検査申請</h3>
+              <p class="process-step-body">
+                動物検疫所への申請・検査対応を代行します。当日もサポートします。
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 8 — final -->
+          <div class="process-step process-step--final">
+            <div class="process-step-left">
+              <div class="process-step-number">08</div>
+            </div>
+            <div class="process-step-content">
+              <div class="process-step-tag process-step-tag--final">ゴール</div>
+              <h3 class="process-step-title">海外へ出発・日本到着 🎉</h3>
+              <p class="process-step-body">
+                渡航当日まで伴走いたします。ペットと一緒に、安心して新しい生活へ。
+              </p>
+            </div>
+          </div>
+
+        </div><!-- /process-timeline -->
+
+        <!-- CTA -->
+        <div class="process-cta-wrap">
+          <a href="#contact" class="process-cta-primary">
+            無料相談をはじめる
+            <span aria-hidden="true">→</span>
+          </a>
+          <p class="process-cta-note">まずはお気軽にご連絡ください。返信は通常24時間以内です。</p>
+        </div>
+
+      </div>
+    </section>
+    <!-- PROCESS END -->
+
+    <!-- PRICING START -->
+<section class="pricing" id="pricing" aria-label="料金">
+  <div class="pricing-inner">
+
+    <!-- Eyebrow -->
+    <div class="pricing-eyebrow">
+      <span class="pricing-eyebrow-dot" aria-hidden="true"></span>
+      <span>料金体制 &nbsp;/&nbsp; Pricing</span>
+    </div>
+
+    <!-- Headline -->
+    <h2 class="pricing-headline">
+      明確な料金体制。<br>
+      <em>隠れた費用は一切ありません。</em>
+    </h2>
+
+    <!-- Lead -->
+    <p class="pricing-lead">
+      すべての費用を事前にご提示します。まずはお気軽にご相談ください。
+    </p>
+
+    <!-- Two pricing cards -->
+    <div class="pricing-cards">
+
+      <!-- Export pricing -->
+      <div class="pricing-card">
+
+        <div class="pricing-card-header">
+          <div class="pricing-card-icon" aria-hidden="true">✈️</div>
+          <div>
+            <div class="pricing-card-tag">Export</div>
+            <h3 class="pricing-card-title">日本から海外への<br>輸出サポート</h3>
+          </div>
+        </div>
+
+        <!-- Base fee -->
+        <div class="pricing-base">
+          <div class="pricing-base-label">基本料金</div>
+          <div class="pricing-base-amount">¥50,000<span class="pricing-base-tax">〜</span></div>
+          <div class="pricing-base-note">輸出検査申請代行含む</div>
+        </div>
+
+        <!-- Line items -->
+        <div class="pricing-items">
+
+          <div class="pricing-group-label">仕向先書類作成</div>
+
+          <div class="pricing-item">
+            <span class="pricing-item-name">EU・イギリス</span>
+            <span class="pricing-item-price">¥30,000</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">シンガポール</span>
+            <span class="pricing-item-price">¥30,000</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">香港</span>
+            <span class="pricing-item-price">¥20,000</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">北米</span>
+            <span class="pricing-item-price">¥20,000</span>
+          </div>
+          <div class="pricing-item pricing-item--note">
+            <span class="pricing-item-name">その他地域</span>
+            <span class="pricing-item-price pricing-item-price--mute">お問い合わせ</span>
+          </div>
+
+          <div class="pricing-divider" aria-hidden="true"></div>
+
+          <div class="pricing-group-label">オプション</div>
+
+          <div class="pricing-item">
+            <span class="pricing-item-name">輸出検査申請代行</span>
+            <span class="pricing-item-price pricing-item-price--included">基本料金に含む</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">輸出検査代行</span>
+            <span class="pricing-item-price">¥20,000</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">フライト手配</span>
+            <span class="pricing-item-price">¥30,000</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">貨物搬入・通関手続き</span>
+            <span class="pricing-item-price">¥30,000〜</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">超過手荷物チェックイン同行</span>
+            <span class="pricing-item-price">¥20,000〜</span>
+          </div>
+
+        </div><!-- /pricing-items -->
+
+        <a href="#contact" class="pricing-card-cta">
+          輸出サポートを相談する <span aria-hidden="true">→</span>
+        </a>
+
+      </div><!-- /export pricing card -->
+
+      <!-- Import pricing -->
+      <div class="pricing-card">
+
+        <div class="pricing-card-header">
+          <div class="pricing-card-icon" aria-hidden="true">🏡</div>
+          <div>
+            <div class="pricing-card-tag pricing-card-tag--import">Import</div>
+            <h3 class="pricing-card-title">海外から日本への<br>輸入サポート</h3>
+          </div>
+        </div>
+
+        <!-- Base fee -->
+        <div class="pricing-base">
+          <div class="pricing-base-label">基本料金</div>
+          <div class="pricing-base-amount">¥50,000<span class="pricing-base-tax">〜</span></div>
+          <div class="pricing-base-note">輸入検査申請代行含む</div>
+        </div>
+
+        <!-- Line items -->
+        <div class="pricing-items">
+
+          <div class="pricing-group-label">オプション</div>
+
+          <div class="pricing-item">
+            <span class="pricing-item-name">入国書類作成<br><span class="pricing-item-sub">FromAC・RE含む</span></span>
+            <span class="pricing-item-price">¥30,000</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">輸入検査申請代行</span>
+            <span class="pricing-item-price pricing-item-price--included">基本料金に含む</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-item-name">通関手続き<br><span class="pricing-item-sub">貨物の場合</span></span>
+            <span class="pricing-item-price">¥30,000〜</span>
+          </div>
+
+        </div><!-- /pricing-items -->
+
+        <!-- Note -->
+        <div class="pricing-note-box">
+          <p class="pricing-note-text">
+            料金はペットの種類・仕向先・サービス内容によって異なります。
+            まずは無料相談にてお見積もりをご提示いたします。
+          </p>
+        </div>
+
+        <a href="#contact" class="pricing-card-cta pricing-card-cta--import">
+          輸入サポートを相談する <span aria-hidden="true">→</span>
+        </a>
+
+      </div><!-- /import pricing card -->
+
+    </div><!-- /pricing-cards -->
+
+    <!-- Bottom note -->
+    <p class="pricing-bottom-note">
+      ※ 表示価格はすべて税別です。別途実費（航空運賃・検疫手数料など）が発生する場合があります。
+    </p>
+
+  </div>
+</section>
+<!-- PRICING END -->
+
+<!-- CONTACT START -->
+<section class="contact" id="contact" aria-label="お問い合わせ">
+  <div class="contact-inner">
+
+    <!-- Eyebrow -->
+    <div class="contact-eyebrow">
+      <span class="contact-eyebrow-dot" aria-hidden="true"></span>
+      <span>お問い合わせ &nbsp;/&nbsp; Contact Us</span>
+    </div>
+
+    <!-- Headline -->
+    <h2 class="contact-headline">
+      まずは、<br>
+      <em>お気軽にご相談ください。</em>
+    </h2>
+
+    <!-- Lead -->
+    <p class="contact-lead">
+      ペットの国際移動に関するご質問・ご相談は何でもお気軽にどうぞ。<br>
+      返信は通常24時間以内です。
+    </p>
+
+    <!-- Reassurance badges -->
+    <div class="contact-badges">
+      <div class="contact-badge">
+        <span class="contact-badge-icon" aria-hidden="true">📅</span>
+        <span class="contact-badge-text">24時間以内返信</span>
+      </div>
+      <div class="contact-badge">
+        <span class="contact-badge-icon" aria-hidden="true">🔒</span>
+        <span class="contact-badge-text">無料相談</span>
+      </div>
+      <div class="contact-badge">
+        <span class="contact-badge-icon" aria-hidden="true">💬</span>
+        <span class="contact-badge-text">多言語対応</span>
+      </div>
+    </div>
+
+    <!-- Form + sidebar layout -->
+    <div class="contact-layout">
+
+      <!-- Form -->
+      <form class="contact-form" aria-label="お問い合わせフォーム">
+
+        <!-- Row 1: Name -->
+        <div class="contact-row">
+          <div class="contact-field">
+            <label class="contact-label" for="name-ja">お名前 <span class="contact-required" aria-label="必須">*</span></label>
+            <input class="contact-input" type="text" id="name-ja" name="name-ja" placeholder="山田 花子" autocomplete="name" required>
+          </div>
+          <div class="contact-field">
+            <label class="contact-label" for="name-en">お名前（英文） <span class="contact-required" aria-label="必須">*</span></label>
+            <input class="contact-input" type="text" id="name-en" name="name-en" placeholder="Hanako Yamada" autocomplete="name" required>
+          </div>
+        </div>
+
+        <!-- Row 2: Service type + destination -->
+        <div class="contact-row">
+          <div class="contact-field">
+            <label class="contact-label" for="service-type">ご依頼項目 <span class="contact-required" aria-label="必須">*</span></label>
+            <select class="contact-input contact-select" id="service-type" name="service-type" required>
+              <option value="" disabled selected>選択してください</option>
+              <option value="export">輸出（日本から海外へ）</option>
+              <option value="import">輸入（海外から日本へ）</option>
+              <option value="unsure">まだ決まっていない</option>
+            </select>
+          </div>
+          <div class="contact-field">
+            <label class="contact-label" for="destination">目的地・出発国 <span class="contact-required" aria-label="必須">*</span></label>
+            <input class="contact-input" type="text" id="destination" name="destination" placeholder="例：イギリス、シンガポール" required>
+          </div>
+        </div>
+
+        <!-- Row 3: Contact method -->
+        <div class="contact-field">
+          <label class="contact-label">連絡手段 <span class="contact-required" aria-label="必須">*</span></label>
+          <div class="contact-radio-group" role="group" aria-label="連絡手段を選択">
+            <label class="contact-radio">
+              <input type="radio" name="contact-method" value="whatsapp">
+              <span class="contact-radio-box">
+                <span class="contact-radio-icon" aria-hidden="true">📱</span>
+                WhatsApp
+              </span>
+            </label>
+            <label class="contact-radio">
+              <input type="radio" name="contact-method" value="line">
+              <span class="contact-radio-box">
+                <span class="contact-radio-icon" aria-hidden="true">💬</span>
+                LINE
+              </span>
+            </label>
+            <label class="contact-radio">
+              <input type="radio" name="contact-method" value="wechat">
+              <span class="contact-radio-box">
+                <span class="contact-radio-icon" aria-hidden="true">💚</span>
+                WeChat
+              </span>
+            </label>
+            <label class="contact-radio">
+              <input type="radio" name="contact-method" value="email">
+              <span class="contact-radio-box">
+                <span class="contact-radio-icon" aria-hidden="true">✉️</span>
+                メール
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Row 4: Account + phone -->
+        <div class="contact-row">
+          <div class="contact-field">
+            <label class="contact-label" for="account">アカウント</label>
+            <input class="contact-input" type="text" id="account" name="account" placeholder="LINE ID / WhatsApp番号 など">
+          </div>
+          <div class="contact-field">
+            <label class="contact-label" for="phone">電話番号</label>
+            <input class="contact-input" type="tel" id="phone" name="phone" placeholder="例：090-1234-5678" autocomplete="tel">
+          </div>
+        </div>
+
+        <!-- Row 5: Message -->
+        <div class="contact-field">
+          <label class="contact-label" for="message">メッセージ</label>
+          <textarea class="contact-input contact-textarea" id="message" name="message" placeholder="ご質問・ご要望などをご記入ください（任意）" rows="5"></textarea>
+        </div>
+
+        <!-- Submit -->
+        <button class="contact-submit" type="submit">
+          送信する
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <p class="contact-privacy">
+          送信いただいた情報は、お問い合わせへの返信目的のみに使用します。
+        </p>
+
+      </form>
+
+      <!-- Sidebar -->
+      <div class="contact-sidebar">
+
+        <div class="contact-sidebar-card">
+          <div class="contact-sidebar-title">直接ご連絡いただけます</div>
+          <div class="contact-sidebar-channels">
+            <a href="#" class="contact-channel-btn">
+              <span class="contact-channel-icon" aria-hidden="true">📱</span>
+              <div>
+                <div class="contact-channel-name">WhatsApp</div>
+                <div class="contact-channel-sub">タップして開く</div>
+              </div>
+            </a>
+            <a href="#" class="contact-channel-btn">
+              <span class="contact-channel-icon" aria-hidden="true">💬</span>
+              <div>
+                <div class="contact-channel-name">LINE</div>
+                <div class="contact-channel-sub">タップして開く</div>
+              </div>
+            </a>
+            <a href="#" class="contact-channel-btn">
+              <span class="contact-channel-icon" aria-hidden="true">💚</span>
+              <div>
+                <div class="contact-channel-name">WeChat</div>
+                <div class="contact-channel-sub">タップして開く</div>
+              </div>
+            </a>
+            <a href="#" class="contact-channel-btn">
+              <span class="contact-channel-icon" aria-hidden="true">✉️</span>
+              <div>
+                <div class="contact-channel-name">メール</div>
+                <div class="contact-channel-sub">タップして開く</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-sidebar-note">
+          <div class="contact-sidebar-note-icon" aria-hidden="true">🐾</div>
+          <p class="contact-sidebar-note-text">
+            はじめてのご相談でも、どんな些細な疑問でも歓迎です。
+            ペットと一緒の新しい生活を、全力でサポートします。
+          </p>
+        </div>
+
+      </div><!-- /sidebar -->
+
+    </div><!-- /contact-layout -->
+
+  </div>
+</section>
+<!-- CONTACT END -->
+
+<!-- FOOTER START -->
+<footer class="footer" aria-label="フッター">
+  <div class="footer-inner">
+
+    <!-- Top row -->
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="#" class="footer-logo" aria-label="PetPass Japan トップへ">
+          <div class="footer-logo-icon" aria-hidden="true">🐾</div>
+          <span class="footer-logo-text">PetPass Japan</span>
+        </a>
+        <p class="footer-tagline">
+          大切なペットとの海外渡航を、<br>安心してサポートします。
+        </p>
+      </div>
+
+      <!-- Nav links -->
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <div class="footer-nav-label">メニュー</div>
+        <ul class="footer-nav-list">
+          <li><a href="#about" class="footer-nav-link">About</a></li>
+          <li><a href="#export" class="footer-nav-link">輸出サポート</a></li>
+          <li><a href="#import" class="footer-nav-link">輸入サポート</a></li>
+          <li><a href="#pricing" class="footer-nav-link">料金</a></li>
+          <li><a href="#contact" class="footer-nav-link">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact methods -->
+      <div class="footer-contact" aria-label="連絡手段">
+        <div class="footer-nav-label">ご連絡はこちら</div>
+        <ul class="footer-nav-list">
+          <li>
+            <a href="#" class="footer-nav-link footer-contact-link">
+              <span aria-hidden="true">💬</span> LINE
+            </a>
+          </li>
+          <li>
+            <a href="#" class="footer-nav-link footer-contact-link">
+              <span aria-hidden="true">📱</span> WhatsApp
+            </a>
+          </li>
+          <li>
+            <a href="#" class="footer-nav-link footer-contact-link">
+              <span aria-hidden="true">💚</span> WeChat
+            </a>
+          </li>
+          <li>
+            <a href="#" class="footer-nav-link footer-contact-link">
+              <span aria-hidden="true">✉️</span> メール
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div><!-- /footer-top -->
+
+    <!-- Divider -->
+    <div class="footer-divider" aria-hidden="true"></div>
+
+    <!-- Bottom row -->
+    <div class="footer-bottom">
+      <p class="footer-copyright">
+        © 2026 PetPass Japan. All Rights Reserved.
+      </p>
+      <a href="#" class="footer-back-top" aria-label="ページトップへ戻る">
+        トップへ戻る <span aria-hidden="true">↑</span>
+      </a>
+    </div>
+
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
